@@ -11,7 +11,7 @@
 - 🔭 Currently working on **CI/CD automation & Kubernetes deployments**
 - 🌱 Currently learning **GitLab CI/CD · DevSecOps · GitOps**
 - 👯 Looking to collaborate on **open-source DevOps / cloud infrastructure projects**
-- 💬 Ask me about **AWS · Docker · Kubernetes · Jenkins · Terraform**
+- 💬 Ask me about **AWS · Docker · Kubernetes · Jenkins · Terraform . Datadog . GitHub . Linux**
 - 📫 Reach me at **harsh.nitin.chaudhari@outlook.com**
 - ⚡ Fun fact: I automate everything I have to do more than twice!
 
