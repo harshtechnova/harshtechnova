@@ -41,7 +41,7 @@
 ## 🚀 Featured project
 
 ### [End-to-End CI/CD Pipeline Automation](https://github.com/HarshCraft/End-to-End-CI-CD-Pipeline-Project)
-> Jenkins · GitHub · Maven · SonarQube · Docker · ECR · Terraform · EKS
+> Jenkins · GitHub · Maven · SonarQube · Docker · Terraform · EKS
 
 Fully automated pipeline: code push → webhook → Maven build → SonarQube quality gate → S3 artifact → Docker image → EKS deployment. Provisioned with Terraform + manual approval stage for production governance.
 
